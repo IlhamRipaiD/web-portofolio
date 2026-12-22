@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ilham Ripai Darmawan portfolio</title>
+<meta name="description" content="A one-page personal portfolio for a QA tester, AI data evaluator and Laravel developer. Visitors read selected projects, a work history timeline, grouped skills, education and certifications, and can copy an email address or open a LinkedIn profile. It has a bold ultramarine header with an illustration of a laptop, a phone test checklist and a bug report card. Also known as a resume website, CV site or personal homepage.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Spectral:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d0e18);--ink:light-dark(#14110f,#ecedf3);--mut:light-dark(#5b6170,#a0a6ba);--line:light-dark(#e3e5ec,#262838);--acc:light-dark(#1d2bd8,#8d96ff);--soft:light-dark(#f3f4fa,#141626);--hero:light-dark(#1d2bd8,#151c94)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Spectral,Georgia,serif;font-weight:500;line-height:1.05;margin:0}
+h2{font-size:clamp(32px,4.4vw,46px)}
+p{margin:0}
+a{color:inherit}
+.band{padding-block:clamp(40px,6vw,88px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin-inline:auto}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:999px;font:600 15px/1 Inter,sans-serif;text-decoration:none;border:0;cursor:pointer}
+.btn:focus-visible,a:focus-visible{outline:3px solid #ffd84a;outline-offset:3px}
+@keyframes rise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+@keyframes drift{from{transform:translateY(36px)}to{transform:none}}
+a,.btn,.proj,.proj h3,.sk li{transition:color .35s ease,background-color .35s ease,transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s ease}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px -10px rgba(10,15,90,.55)}
+@supports (animation-timeline:view()){.proj,.tl li,.sk>div,.cert li,.deg{animation:drift linear both;animation-timeline:view();animation-range:entry 0% cover 28%}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:var(--hero);color:#fff;padding-top:20px}
+nav{display:flex;flex-wrap:wrap;gap:8px 24px;align-items:center;justify-content:space-between;margin-bottom:clamp(28px,5vw,64px)}
+nav b{font:600 16px Inter,sans-serif}
+nav div{display:flex;flex-wrap:wrap;gap:4px 20px}
+nav div a{text-decoration:none;font-size:15px;opacity:.85;padding:10px 0}
+nav div a:hover{opacity:1}
+.hg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,56px);align-items:center}
+.role{font-size:17px;color:#c9cdff;margin-bottom:14px}
+.hero h1{font-size:clamp(42px,6vw,72px);margin-bottom:22px}
+.lede{font-size:clamp(17px,1.6vw,19px);max-width:34em;color:#eef0ff}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.cta .p{background:#fff;color:#1d2bd8}
+.cta .s{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px rgba(255,255,255,.55)}
+.where{margin-top:18px;font-size:15px;color:#c9cdff}
+.art svg{width:100%;height:auto;display:block}
+.hg>div:first-child>*{animation:rise .9s cubic-bezier(.2,.7,.2,1) both}
+.hg>div:first-child>:nth-child(2){animation-delay:.08s}.hg>div:first-child>:nth-child(3){animation-delay:.16s}.hg>div:first-child>:nth-child(4){animation-delay:.24s}.hg>div:first-child>:nth-child(5){animation-delay:.32s}
+.art{animation:rise 1.1s .15s cubic-bezier(.2,.7,.2,1) both}
+.art g,.art circle,.art rect{transform-box:fill-box}
+.orb{transform-origin:center;animation:breathe 9s ease-in-out infinite}
+.ph{animation:float 6s ease-in-out infinite}
+.bug{animation:float 7s ease-in-out -2.5s infinite}
+.rw{transform-origin:left center;animation:pop .6s cubic-bezier(.2,.8,.25,1.25) both}
+.scan{animation:scan 4.5s 1.8s ease-in-out infinite alternate}
+.sq{stroke-dasharray:100;animation:draw 4s ease-in-out infinite}
+.caret{animation:blink 1.1s steps(2,start) infinite}
+@keyframes breathe{0%,100%{transform:scale(1)}50%{transform:scale(1.035)}}
+@keyframes pop{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:none}}
+@keyframes scan{from{transform:translateY(0)}to{transform:translateY(125px)}}
+@keyframes draw{0%{stroke-dashoffset:100}45%,75%{stroke-dashoffset:0}100%{stroke-dashoffset:-100}}
+@keyframes blink{to{visibility:hidden}}
+nav div a{background:linear-gradient(currentColor,currentColor) 0 calc(100% - 6px)/0 2px no-repeat;transition:background-size .35s ease,opacity .35s}
+nav div a:hover{background-size:100% 2px;text-decoration:none}
+@media(max-width:760px){.hg{grid-template-columns:minmax(0,1fr)}.art{order:-1;max-width:460px}}
+</style>
+<header class="band hero">
+  <div class="wrap">
+    <nav aria-label="Sections">
+      <b>Ilham Ripai Darmawan</b>
+      <div><a href="#work">Work</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div>
+    </nav>
+    <div class="hg">
+      <div>
+        <p class="role">QA Tester · AI Data Evaluator · Laravel Developer</p>
+        <h1>Ilham Ripai Darmawan</h1>
+        <p class="lede">Information Systems graduate from Bogor, Indonesia. I test mobile apps against written test plans, evaluate AI output for accuracy and safety, and build web applications with Laravel and PHP.</p>
+        <div class="cta">
+          <a class="btn p" href="mailto:ilham.ripai@gmail.com">Email Me</a>
+          <a class="btn s" href="https://www.linkedin.com/in/ilham-ripai-darmawan">LinkedIn</a>
+        </div>
+        <p class="where">ilham.ripai@gmail.com · Remote, GMT+7</p>
+      </div>
+      <div class="art" aria-hidden="true">
+        <svg viewBox="0 0 560 460" font-family="Inter,system-ui,sans-serif">
+          <defs>
+            <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4654f0"/><stop offset="1" stop-color="#2532de"/></linearGradient>
+            <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eef0f8"/></linearGradient>
+          </defs>
+          <circle class="orb" cx="300" cy="210" r="205" fill="url(#sky)"/>
+          <ellipse cx="285" cy="432" rx="250" ry="20" fill="#0f1690" opacity=".55"/>
+          <!-- laptop -->
+          <rect x="78" y="78" width="380" height="240" rx="16" fill="#0f1690" opacity=".5"/>
+          <rect x="66" y="66" width="380" height="240" rx="16" fill="#14110f"/>
+          <rect x="66" y="66" width="380" height="4" rx="2" fill="#3a3c4c"/>
+          <rect x="82" y="82" width="348" height="208" rx="6" fill="url(#glass)"/>
+          <rect x="82" y="82" width="38" height="208" fill="#e4e7f3"/>
+          <g fill="#b8bdd2"><rect x="94" y="100" width="14" height="6" rx="3"/><rect x="94" y="118" width="14" height="6" rx="3"/><rect x="94" y="136" width="14" height="6" rx="3"/><rect x="94" y="154" width="14" height="6" rx="3"/><rect x="94" y="172" width="14" height="6" rx="3"/><rect x="94" y="190" width="14" height="6" rx="3"/><rect x="94" y="208" width="14" height="6" rx="3"/><rect x="94" y="226" width="14" height="6" rx="3"/><rect x="94" y="244" width="14" height="6" rx="3"/></g>
+          <rect x="120" y="166" width="310" height="18" fill="#fde6e6"/>
+          <g>
+            <rect x="134" y="100" width="56" height="6" rx="3" fill="#1d2bd8"/><rect x="198" y="100" width="120" height="6" rx="3" fill="#9298b0"/>
+            <rect x="150" y="118" width="40" height="6" rx="3" fill="#1d2bd8"/><rect x="198" y="118" width="170" height="6" rx="3" fill="#9298b0"/>
+            <rect x="150" y="136" width="96" height="6" rx="3" fill="#9298b0"/><rect x="254" y="136" width="60" height="6" rx="3" fill="#1d2bd8"/>
+            <rect x="150" y="154" width="140" height="6" rx="3" fill="#9298b0"/>
+            <rect x="150" y="172" width="70" height="6" rx="3" fill="#d64545"/><rect x="228" y="172" width="110" height="6" rx="3" fill="#9298b0"/>
+            <path class="sq" pathLength="100" d="M150 182 q4 -4 8 0 t8 0 t8 0 t8 0 t8 0 t8 0 t8 0 t8 0 t8 0" fill="none" stroke="#d64545" stroke-width="1.6"/>
+            <rect x="150" y="190" width="120" height="6" rx="3" fill="#9298b0"/>
+            <rect x="134" y="208" width="48" height="6" rx="3" fill="#1d2bd8"/><rect x="190" y="208" width="90" height="6" rx="3" fill="#9298b0"/>
+            <rect x="150" y="226" width="150" height="6" rx="3" fill="#9298b0"/>
+            <rect x="134" y="244" width="30" height="6" rx="3" fill="#1d2bd8"/><rect class="caret" x="170" y="241" width="2" height="12" fill="#1d2bd8"/>
+          </g>
+          <path d="M40 306 H472 L494 330 Q496 342 484 342 H28 Q16 342 18 330 Z" fill="#c7cad8"/>
+          <path d="M40 306 H472 L476 311 H36 Z" fill="#eceef5"/>
+          <rect x="226" y="306" width="60" height="6" rx="3" fill="#a5a9bc"/>
+          <path d="M18 330 Q16 342 28 342 H484 Q496 342 494 330 Z" fill="#9fa4b9"/>
+          <!-- phone --><g class="ph">
+          <rect x="378" y="160" width="160" height="290" rx="26" fill="#0f1690" opacity=".5"/>
+          <rect x="364" y="148" width="160" height="290" rx="26" fill="#14110f"/>
+          <rect x="366" y="152" width="3" height="270" rx="1.5" fill="#3a3c4c"/>
+          <rect x="374" y="160" width="140" height="266" rx="18" fill="#fff"/>
+          <rect x="424" y="166" width="40" height="9" rx="4.5" fill="#14110f"/>
+          <text x="388" y="200" font-size="13" font-weight="600" fill="#14110f">Test Plan</text>
+          <text x="388" y="215" font-size="10" fill="#6b7186">Retest After Fixes</text>
+          <rect class="scan" x="378" y="226" width="132" height="22" rx="6" fill="#1d2bd8" opacity=".08"/><g id="rows"></g>
+          <rect x="388" y="394" width="112" height="22" rx="11" fill="#1d2bd8"/>
+          <text x="444" y="409" font-size="10" font-weight="600" fill="#fff" text-anchor="middle">Send Report</text></g>
+          <!-- bug card --><g class="bug">
+          <rect x="22" y="262" width="214" height="112" rx="14" fill="#0f1690" opacity=".5"/>
+          <rect x="12" y="252" width="214" height="112" rx="14" fill="#fff"/>
+          <rect x="12" y="252" width="214" height="3" rx="1.5" fill="#ffffff"/>
+          <rect x="28" y="268" width="50" height="20" rx="10" fill="#fde3e3"/>
+          <text x="53" y="282" font-size="11" font-weight="600" fill="#c62f2f" text-anchor="middle">Bug</text>
+          <text x="88" y="282" font-size="10" fill="#6b7186">High Priority</text>
+          <text x="28" y="312" font-size="13.5" font-weight="600" fill="#14110f">Task Time Shifted +7 h</text>
+          <text x="28" y="332" font-size="10.5" fill="#6b7186">Steps to Reproduce · 3</text>
+          <rect x="28" y="344" width="120" height="6" rx="3" fill="#e3e5ec"/></g>
+        </svg>
+      </div>
+    </div>
+  </div>
+</header>
+
+<style>
+.sec h2{margin-bottom:clamp(20px,3vw,36px)}
+.proj{margin-inline:-16px;padding-inline:16px;display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr);gap:12px clamp(20px,4vw,56px);padding-block:clamp(22px,3vw,34px);border-top:1px solid var(--line)}
+.proj:last-child{border-bottom:1px solid var(--line)}
+.proj:hover{background:var(--soft)}.proj:hover h3{color:var(--acc)}
+.proj:hover .find{background:var(--bg)}
+.meta{font-size:15px;color:var(--mut)}
+.meta b{display:block;color:var(--ink);font-weight:600;font-size:16px}
+.proj h3{font-size:clamp(24px,2.6vw,30px);margin-bottom:10px}
+.proj p{max-width:44em}
+.tags{margin-top:12px;font-size:14px;color:var(--acc);font-weight:500}
+.find{transition:background-color .35s ease;display:flex;gap:16px;align-items:center;margin-top:16px;padding:14px 18px;background:var(--soft);border-radius:12px;max-width:44em}
+.find strong{font:600 clamp(32px,4vw,44px)/1 Spectral,Georgia,serif;color:var(--acc);flex:none}
+.find span{font-size:15px}
+@media(max-width:700px){.proj{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band sec" id="work">
+  <div class="wrap">
+    <h2>Selected Work</h2>
+    <div id="projects"></div>
+  </div>
+</section>
+
+<style>
+#experience{background:var(--soft)}
+.tl{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:0 clamp(24px,4vw,56px)}
+.tl li{position:relative;padding:0 0 22px 26px;border-left:2px solid var(--line);margin-left:6px}
+.tl li::before{content:"";position:absolute;left:-7px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--bg);box-shadow:inset 0 0 0 3px var(--acc)}
+.tl .d{font-size:14px;color:var(--mut)}
+.tl li.now::after{content:"";position:absolute;left:-7px;top:6px;width:12px;height:12px;border-radius:50%;box-shadow:0 0 0 0 var(--acc);animation:ring 2.2s ease-out infinite}
+@keyframes ring{from{box-shadow:0 0 0 0 color-mix(in srgb,var(--acc) 55%,transparent)}to{box-shadow:0 0 0 12px transparent}}
+.tl .r{font-weight:600}
+.tl .o{color:var(--mut);font-size:15px}
+.tl .x{font-size:15px;margin-top:4px}
+</style>
+<section class="band sec" id="experience">
+  <div class="wrap">
+    <h2>Experience</h2>
+    <ol class="tl" id="timeline"></ol>
+  </div>
+</section>
+
+<style>
+.sk{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:28px clamp(24px,4vw,48px)}
+.sk h3{font:600 16px Inter,sans-serif;margin-bottom:10px;padding-bottom:8px;border-bottom:2px solid var(--acc)}
+.sk ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.sk li{font-size:14px;padding:6px 12px;border-radius:999px;background:var(--soft)}
+.sk li:hover{background:var(--acc);color:#fff;transform:translateY(-2px)}
+</style>
+<section class="band sec" id="skills">
+  <div class="wrap">
+    <h2>Skills</h2>
+    <div class="sk" id="skillgrid"></div>
+  </div>
+</section>
+
+<style>
+#education{border-top:1px solid var(--line)}
+.ed{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:28px clamp(24px,5vw,72px)}
+.deg h3{font-size:clamp(24px,2.6vw,30px);margin-bottom:8px}
+.deg p{color:var(--mut)}
+.cert{list-style:none;margin:0;padding:0}
+.cert li{padding:12px 0;border-top:1px solid var(--line)}
+.cert li:last-child{border-bottom:1px solid var(--line)}
+@media(max-width:700px){.ed{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band sec" id="education">
+  <div class="wrap ed">
+    <div class="deg">
+      <h2 style="margin-bottom:20px">Education</h2>
+      <h3>Bachelor of Information Systems</h3>
+      <p>Kesatuan Institute of Business and Informatics, Bogor · 2020–2024</p>
+    </div>
+    <div>
+      <h2 style="margin-bottom:20px">Certifications</h2>
+      <ul class="cert" id="certs"></ul>
+    </div>
+  </div>
+</section>
+
+<style>
+#contact{background:var(--hero);color:#fff}
+.ct{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:28px clamp(24px,5vw,72px);align-items:end}
+#contact h2{margin-bottom:16px}
+#contact p{color:#eef0ff;max-width:36em}
+.mail{font:500 clamp(20px,2.4vw,26px)/1.3 Spectral,Georgia,serif;overflow-wrap:anywhere}
+.acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:16px}
+.acts .p{background:#fff;color:#1d2bd8}
+.acts .s{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px rgba(255,255,255,.55)}
+footer{margin-top:clamp(40px,6vw,72px);padding-top:18px;border-top:1px solid rgba(255,255,255,.25);font-size:14px;color:#c9cdff}
+@media(max-width:700px){.ct{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="contact">
+  <div class="wrap">
+    <div class="ct">
+      <div>
+        <h2>Open to Remote QA, AI Evaluation and Laravel Work</h2>
+        <p>Based in Bogor, Indonesia (GMT+7). I work in English and Indonesian, follow written guidelines closely and report what I find with clear steps to reproduce.</p>
+      </div>
+      <div>
+        <p class="mail" id="mail">ilham.ripai@gmail.com</p>
+        <div class="acts">
+          <button class="btn p" id="copy" type="button">Copy Email</button>
+          <a class="btn s" href="https://www.linkedin.com/in/ilham-ripai-darmawan">linkedin.com/in/ilham-ripai-darmawan</a>
+        </div>
+      </div>
+    </div>
+    <footer>© 2026 Ilham Ripai Darmawan</footer>
+  </div>
+</section>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+const rows=[["#1f9d55","p",150],["#1f9d55","p",120],["#e8a317","i",140],["#1f9d55","p",110],["#d64545","f",150],["#e8a317","i",125]];
+document.getElementById('rows').innerHTML=rows.map(([c,k,w],i)=>{
+  const y=238+i*25, icon=k==='p'?`<path d="M386 ${y} l3 3 l5 -6" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>`
+    :k==='f'?`<path d="M387 ${y-3} l5 5 M392 ${y-3} l-5 5" stroke="#fff" stroke-width="2" stroke-linecap="round"/>`
+    :`<rect x="388.6" y="${y-5}" width="2" height="6" rx="1" fill="#fff"/><circle cx="389.6" cy="${y+3}" r="1.2" fill="#fff"/>`;
+  return `<g class="rw" style="animation-delay:${0.5+i*0.18}s"><circle cx="389.5" cy="${y}" r="8" fill="${c}"/>${icon}<rect x="404" y="${y-6}" width="${(w-40)*0.8}" height="6" rx="3" fill="#cfd3e2"/><rect x="404" y="${y+3}" width="${(w-70)*0.8}" height="5" rx="2.5" fill="#e8eaf2"/></g>`;
+}).join('');
+
+const projects=[
+ {y:"December 2026",r:"Freelance QA Tester",o:"Upwork Client · Remote",t:"Pre-Release iOS Services Marketplace App",
+  d:"Ran the client’s 17-step test plan through TestFlight on customer and professional accounts: sign-up, onboarding, service listings, task posting, proposals, the job flow and in-app messaging. After the developer pushed fixes, I retested the same flows and isolated new defects. The report came in English, with results per step, steps to reproduce and more than 200 labelled screenshots.",
+  f:["+7 h","A time zone error moved every task time by seven hours, which stopped customers from accepting proposals."],
+  g:"Manual Testing · Regression Testing · Bug Reporting · TestFlight · iOS"},
+ {y:"October 2026 – Present",r:"Language Specialist and Video Fraud Detection Analyst",o:"iMerit · Remote Contractor",t:"AI Data Quality",
+  d:"Rate conversations between customers and an AI assistant in Chinese (Simplified) for accuracy, relevance, safety and helpfulness, and classify user intent, after passing the Chinese Intent and Helpfulness Classification qualification. Before that, reviewed short first-person videos for fraud, capture errors and data quality issues in data used to train AI-powered robots.",
+  g:"AI Response Evaluation · Intent Classification · Video Fraud Detection · Data Annotation"},
+ {y:"February – October 2026",r:"IT Systems Specialist",o:"iDE Tax & Legal Consultants",t:"Bilingual Article System and Tax Calculators",
+  d:"Built a Laravel article management system in Indonesian and English, with Quill.js editing, image and PDF uploads and DeepL translation, synced to the public website as JSON. On the public site: article pages, an image lightbox, PDF preview with PDF.js and share buttons. Also built interactive calculators for PPh 21 TER, PPh 21 Masa, Corporate Income Tax, PPh 23 and PPh 4(2).",
+  g:"Laravel · PHP · MySQL · Quill.js · PDF.js · DeepL API"},
+ {y:"July 2025 – January 2026",r:"IT Support",o:"Kreston Indonesia",t:"Office IT Operations and Internal Websites",
+  d:"Kept the office running day to day: employee laptops, hardware and software assets, network configuration, printers and the equipment for meetings, training and seminars. Developed and maintained the firm’s Laravel-based websites, inspected hardware and wrote the daily hardware damage report in the IT log book.",
+  g:"IT Asset Management · Network Configuration · Hardware Support · Laravel · Documentation"},
+ {y:"February – June 2024",r:"SPBE Analyst",o:"Ministry of Public Works and Housing (PUPR)",t:"Electronic Government System (SPBE) Audit",
+  d:"Audited electronic government systems to find inefficiencies, wrote SOPs and designed network topologies for the Competency Development Center PUPR Region IV in Bandung, and supported its events and training.",
+  g:"System Analysis · SOPs · Network Design"},
+ {y:"March – June 2023",r:"Full Stack Developer",o:"Indonesian Red Cross Hospital Bogor",t:"Hardware Damage Reporting Website",
+  d:"Built a Laravel website where staff record hardware damage in one structured place, alongside hardware maintenance and technical documentation.",
+  g:"Laravel · PHP · MySQL"}
+];
+document.getElementById('projects').innerHTML=projects.map(p=>`<article class="proj">
+ <div class="meta"><b>${esc(p.y)}</b>${esc(p.r)}<br>${esc(p.o)}</div>
+ <div><h3>${esc(p.t)}</h3><p>${esc(p.d)}</p>${p.f?`<div class="find"><strong>${esc(p.f[0])}</strong><span>${esc(p.f[1])}</span></div>`:''}<p class="tags">${esc(p.g)}</p></div>
+</article>`).join('');
+
+const jobs=[
+ ["December 2026","QA Tester – iOS Mobile App","Upwork · Freelance, Remote"],
+ ["November 2026 – Present","Language Specialist – Chinese (Simplified)","iMerit · Remote Contractor"],
+ ["October – November 2026","Video Fraud Detection Analyst","iMerit · Remote Contractor"],
+ ["February – October 2026","IT Systems Specialist","iDE Tax & Legal Consultants","Also handled tax calculations (PPh and PPN) and converted documents for tax reporting and archives."],
+ ["July 2025 – January 2026","IT Support","Kreston Indonesia"],
+ ["February – June 2024","SPBE Analyst (Electronic-Based Government System)","Ministry of Public Works and Housing (PUPR)"],
+ ["March – June 2023","Full Stack Developer","Indonesian Red Cross Hospital Bogor"],
+ ["October – December 2018","IT Support","Indonesian Red Cross Hospital Bogor","Hardware maintenance, software installation and network troubleshooting with the hospital information system (SIMRS) team."]
+];
+document.getElementById('timeline').innerHTML=jobs.map(([d,r,o,x])=>`<li${/Present|December 2026/.test(d)?' class="now"':''}><div class="d">${esc(d)}</div><div class="r">${esc(r)}</div><div class="o">${esc(o)}</div>${x?`<p class="x">${esc(x)}</p>`:''}</li>`).join('');
+
+const skills=[
+ ["QA & Testing",["Manual QA Testing","Mobile App Testing (iOS)","Regression Testing","Bug Reporting","API Testing","TestFlight","Postman"]],
+ ["AI & Data Quality",["AI Response Evaluation","Intent Classification","Video Fraud Detection","Visual Data Review","Data Annotation","Quality Review","Classification Guidelines","Attention to Detail"]],
+ ["Development",["PHP","Laravel","MySQL","HTML","CSS","Git","UI/UX Design","Figma","Technical Writing"]],
+ ["IT Support",["IT Asset and Service Management","Printer and Hardware Support","Laptop Maintenance","Network Troubleshooting","Data Management and Documentation"]],
+ ["Software",["Microsoft Office","Microsoft 365","Google Workspace","Visual Studio Code"]],
+ ["Languages",["Indonesian (Fluent)","English (TOEFL PBT: 470)"]]
+];
+document.getElementById('skillgrid').innerHTML=skills.map(([h,l])=>`<div><h3>${esc(h)}</h3><ul>${l.map(s=>`<li>${esc(s)}</li>`).join('')}</ul></div>`).join('');
+
+const certs=["BNSP Certified Junior Network Administrator","MSIB Internship Program (Batch 6), Ministry of Public Works and Housing · 424 hours","UI/UX Workshop Using Figma","DATCAMP VOL 2 – Data Science Bootcamp","Study Excursion with Information System (SE’IS)","Claude for Professionals & Business Owners: From Basic Prompting to Creating Artifacts, Decks, and Ready-to-Use Reports"];
+document.getElementById('certs').innerHTML=certs.map(c=>`<li>${esc(c)}</li>`).join('');
+
+const btn=document.getElementById('copy');
+btn.addEventListener('click',async()=>{
+  try{await navigator.clipboard.writeText('ilham.ripai@gmail.com');btn.textContent='Copied';}
+  catch(e){btn.textContent='Select the Address Above';}
+  setTimeout(()=>{btn.textContent='Copy Email'},2200);
+});
+}
+</script>
+</body>
+</html>

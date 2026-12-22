@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ilham Ripai Darmawan portfolio</title>
-<meta name="description" content="A one-page personal portfolio for a QA tester, AI data evaluator and Laravel developer. Visitors read selected projects, a work history timeline, grouped skills, education and certifications, and can copy an email address or open a LinkedIn profile. It has a bold ultramarine header with an illustration of a laptop, a phone test checklist and a bug report card. Also known as a resume website, CV site or personal homepage.">
+<meta name="description" content="A one-page personal portfolio for a QA tester, AI data evaluator and Laravel developer. Visitors read selected projects, a work history timeline, grouped skills, education and certifications, and can open a LinkedIn profile. It has a bold ultramarine header with an illustration of a laptop, a phone test checklist and a bug report card. Also known as a resume website, CV site or personal homepage.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Spectral:wght@500;600&display=swap" rel="stylesheet">
@@ -81,10 +81,10 @@ nav div a:hover{background-size:100% 2px;text-decoration:none}
         <h1>Ilham Ripai Darmawan</h1>
         <p class="lede">Information Systems graduate from Bogor, Indonesia. I test mobile apps against written test plans, evaluate AI output for accuracy and safety, and build web applications with Laravel and PHP.</p>
         <div class="cta">
-          <a class="btn p" href="mailto:ilham.ripai@gmail.com">Email Me</a>
-          <a class="btn s" href="https://www.linkedin.com/in/ilham-ripai-darmawan">LinkedIn</a>
+          <a class="btn p" href="https://www.linkedin.com/in/ilham-ripai-darmawan">LinkedIn</a>
+          <a class="btn s" href="#work">See My Work</a>
         </div>
-        <p class="where">ilham.ripai@gmail.com · Remote, GMT+7</p>
+        <p class="where">Bogor, Indonesia · Remote, GMT+7</p>
       </div>
       <div class="art" aria-hidden="true">
         <svg viewBox="0 0 560 460" font-family="Inter,system-ui,sans-serif">
@@ -259,10 +259,9 @@ footer{margin-top:clamp(40px,6vw,72px);padding-top:18px;border-top:1px solid rgb
         <p>Based in Bogor, Indonesia (GMT+7). I work in English and Indonesian, follow written guidelines closely and report what I find with clear steps to reproduce.</p>
       </div>
       <div>
-        <p class="mail" id="mail">ilham.ripai@gmail.com</p>
+        <p class="mail">Let’s connect on LinkedIn</p>
         <div class="acts">
-          <button class="btn p" id="copy" type="button">Copy Email</button>
-          <a class="btn s" href="https://www.linkedin.com/in/ilham-ripai-darmawan">linkedin.com/in/ilham-ripai-darmawan</a>
+          <a class="btn p" href="https://www.linkedin.com/in/ilham-ripai-darmawan">linkedin.com/in/ilham-ripai-darmawan</a>
         </div>
       </div>
     </div>
@@ -333,12 +332,7 @@ document.getElementById('skillgrid').innerHTML=skills.map(([h,l])=>`<div><h3>${e
 const certs=["BNSP Certified Junior Network Administrator","MSIB Internship Program (Batch 6), Ministry of Public Works and Housing · 424 hours","UI/UX Workshop Using Figma","DATCAMP VOL 2 – Data Science Bootcamp","Study Excursion with Information System (SE’IS)","Claude for Professionals & Business Owners: From Basic Prompting to Creating Artifacts, Decks, and Ready-to-Use Reports"];
 document.getElementById('certs').innerHTML=certs.map(c=>`<li>${esc(c)}</li>`).join('');
 
-const btn=document.getElementById('copy');
-btn.addEventListener('click',async()=>{
-  try{await navigator.clipboard.writeText('ilham.ripai@gmail.com');btn.textContent='Copied';}
-  catch(e){btn.textContent='Select the Address Above';}
-  setTimeout(()=>{btn.textContent='Copy Email'},2200);
-});
+
 }
 </script>
 </body>

@@ -27,7 +27,7 @@ a{color:inherit}
 @keyframes drift{from{transform:translateY(36px)}to{transform:none}}
 a,.btn,.proj,.proj h3,.sk li{transition:color .35s ease,background-color .35s ease,transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s ease}
 .btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px -10px rgba(10,15,90,.55)}
-@supports (animation-timeline:view()){.proj,.tl li,.sk>div,.cert li,.deg{animation:drift linear both;animation-timeline:view();animation-range:entry 0% cover 28%}}
+@supports (animation-timeline:view()){.proj,.sk>div,.cert li,.deg{animation:drift linear both;animation-timeline:view();animation-range:entry 0% cover 28%}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
@@ -170,15 +170,29 @@ nav div a:hover{background-size:100% 2px;text-decoration:none}
 
 <style>
 #experience{background:var(--soft)}
-.tl{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:0 clamp(24px,4vw,56px)}
-.tl li{position:relative;padding:0 0 22px 26px;border-left:2px solid var(--line);margin-left:6px}
-.tl li::before{content:"";position:absolute;left:-7px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--bg);box-shadow:inset 0 0 0 3px var(--acc)}
-.tl .d{font-size:14px;color:var(--mut)}
-.tl li.now::after{content:"";position:absolute;left:-7px;top:6px;width:12px;height:12px;border-radius:50%;box-shadow:0 0 0 0 var(--acc);animation:ring 2.2s ease-out infinite}
-@keyframes ring{from{box-shadow:0 0 0 0 color-mix(in srgb,var(--acc) 55%,transparent)}to{box-shadow:0 0 0 12px transparent}}
-.tl .r{font-weight:600}
+.tl{--dw:11.5em;list-style:none;margin:0;padding:0;position:relative;view-timeline:--tl block}
+.tl::before,.tl::after{content:"";position:absolute;top:10px;bottom:30px;left:calc(var(--dw) + 23px);width:2px;border-radius:2px;background:var(--line)}
+.tl::after{background:var(--acc);transform-origin:top}
+.tl li{position:relative;display:grid;grid-template-columns:var(--dw) 48px minmax(0,1fr);padding-bottom:28px;view-timeline:--it block}
+.tl li::before{content:"";position:absolute;z-index:1;left:calc(var(--dw) + 17px);top:5px;width:14px;height:14px;border-radius:50%;background:var(--acc);box-shadow:0 0 0 4px var(--soft),inset 0 0 0 3px var(--acc);transition:scale .4s cubic-bezier(.2,.7,.2,1)}
+.tl li.now::after{content:"";position:absolute;left:calc(var(--dw) + 17px);top:5px;width:14px;height:14px;border-radius:50%;animation:ring 2.2s ease-out infinite}
+@keyframes ring{from{box-shadow:0 0 0 0 color-mix(in srgb,var(--acc) 55%,transparent)}to{box-shadow:0 0 0 14px transparent}}
+.tl .d{grid-column:1;text-align:right;font-size:14px;color:var(--mut);padding-top:2px}
+.tl .c{grid-column:3;transition:transform .45s cubic-bezier(.2,.7,.2,1)}
+.tl li:hover::before{scale:1.35}.tl li:hover .c{transform:translateX(6px)}
+.tl .r{font-weight:600;font-size:17px}
 .tl .o{color:var(--mut);font-size:15px}
-.tl .x{font-size:15px;margin-top:4px}
+.tl .x{font-size:15px;margin-top:6px;max-width:44em}
+.tl .lk{display:inline-block;margin-top:6px;font-size:14px;font-weight:500;color:var(--acc);text-decoration:none}
+.tl .lk:hover{text-decoration:underline}
+@supports (animation-timeline:view()){
+.tl::after{animation:grow linear both;animation-timeline:--tl;animation-range:entry 35% exit 55%}
+.tl li::before{animation:fill linear both;animation-timeline:--it;animation-range:entry 60% cover 42%}
+.tl .c,.tl .d{animation:slide linear both;animation-timeline:--it;animation-range:entry 0% cover 32%}}
+@keyframes grow{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+@keyframes fill{from{background:var(--soft);transform:scale(.75)}to{background:var(--acc);transform:none}}
+@keyframes slide{from{translate:0 30px}to{translate:0 0}}
+@media(max-width:700px){.tl{--dw:0px}.tl li{grid-template-columns:34px minmax(0,1fr)}.tl .d{grid-column:2;text-align:left;padding:0}.tl .c{grid-column:2}.tl::before,.tl::after{left:6px}.tl li::before,.tl li.now::after{left:0}}
 </style>
 <section class="band sec" id="experience">
   <div class="wrap">
@@ -277,7 +291,7 @@ const projects=[
   d:"Rate conversations between customers and an AI assistant in Chinese (Simplified) for accuracy, relevance, safety and helpfulness, and classify user intent, after passing the Chinese Intent and Helpfulness Classification qualification. Before that, reviewed short first-person videos for fraud, capture errors and data quality issues in data used to train AI-powered robots.",
   g:"AI Response Evaluation · Intent Classification · Video Fraud Detection · Data Annotation"},
  {y:"February – October 2026",r:"IT Systems Specialist",o:"iDE Tax & Legal Consultants",t:"Bilingual Article System and Tax Calculators",
-  d:"Built a Laravel article management system in Indonesian and English, with Quill.js editing, image and PDF uploads and DeepL translation, synced to the public website as JSON. On the public site: article pages, an image lightbox, PDF preview with PDF.js and share buttons. Also built interactive calculators for PPh 21 TER, PPh 21 Masa, Corporate Income Tax, PPh 23 and PPh 4(2).",
+  d:"Built a Laravel article management system in Indonesian and English, with Quill.js editing, image and PDF uploads and DeepL translation, synced to the public website as JSON. On the public site: article pages, an image lightbox, PDF preview with PDF.js and share buttons. Also built interactive calculators for PPh 21 TER, PPh 21 Masa, Corporate Income Tax, PPh 23 and PPh 4(2), and handled PPh and PPN calculations and document conversion for tax reporting and archives.",
   g:"Laravel · PHP · MySQL · Quill.js · PDF.js · DeepL API"},
  {y:"July 2025 – January 2026",r:"IT Support",o:"Kreston Indonesia",t:"Office IT Operations and Internal Websites",
   d:"Kept the office running day to day: employee laptops, hardware and software assets, network configuration, printers and the equipment for meetings, training and seminars. Developed and maintained the firm’s Laravel-based websites, inspected hardware and wrote the daily hardware damage report in the IT log book.",
@@ -289,22 +303,22 @@ const projects=[
   d:"Built a Laravel website where staff record hardware damage in one structured place, alongside hardware maintenance and technical documentation.",
   g:"Laravel · PHP · MySQL"}
 ];
-document.getElementById('projects').innerHTML=projects.map(p=>`<article class="proj">
+document.getElementById('projects').innerHTML=projects.map((p,i)=>`<article class="proj" id="${['p-qa','p-ai','p-ide','p-kreston','p-spbe','p-pmi'][i]}">
  <div class="meta"><b>${esc(p.y)}</b>${esc(p.r)}<br>${esc(p.o)}</div>
  <div><h3>${esc(p.t)}</h3><p>${esc(p.d)}</p>${p.f?`<div class="find"><strong>${esc(p.f[0])}</strong><span>${esc(p.f[1])}</span></div>`:''}<p class="tags">${esc(p.g)}</p></div>
 </article>`).join('');
 
 const jobs=[
- ["December 2026","QA Tester – iOS Mobile App","Upwork · Freelance, Remote"],
- ["November 2026 – Present","Language Specialist – Chinese (Simplified)","iMerit · Remote Contractor"],
- ["October – November 2026","Video Fraud Detection Analyst","iMerit · Remote Contractor"],
- ["February – October 2026","IT Systems Specialist","iDE Tax & Legal Consultants","Also handled tax calculations (PPh and PPN) and converted documents for tax reporting and archives."],
- ["July 2025 – January 2026","IT Support","Kreston Indonesia"],
- ["February – June 2024","SPBE Analyst (Electronic-Based Government System)","Ministry of Public Works and Housing (PUPR)"],
- ["March – June 2023","Full Stack Developer","Indonesian Red Cross Hospital Bogor"],
- ["October – December 2018","IT Support","Indonesian Red Cross Hospital Bogor","Hardware maintenance, software installation and network troubleshooting with the hospital information system (SIMRS) team."]
+ ["December 2026","QA Tester – iOS Mobile App","Upwork · Freelance, Remote","p-qa"],
+ ["November 2026 – Present","Language Specialist – Chinese (Simplified)","iMerit · Remote Contractor","p-ai"],
+ ["October – November 2026","Video Fraud Detection Analyst","iMerit · Remote Contractor","p-ai"],
+ ["February – October 2026","IT Systems Specialist","iDE Tax & Legal Consultants","p-ide"],
+ ["July 2025 – January 2026","IT Support","Kreston Indonesia","p-kreston"],
+ ["February – June 2024","SPBE Analyst (Electronic-Based Government System)","Ministry of Public Works and Housing (PUPR)","p-spbe"],
+ ["March – June 2023","Full Stack Developer","Indonesian Red Cross Hospital Bogor","p-pmi"],
+ ["October – December 2018","IT Support","Indonesian Red Cross Hospital Bogor","","Hardware maintenance, software installation and network troubleshooting with the hospital information system (SIMRS) team."]
 ];
-document.getElementById('timeline').innerHTML=jobs.map(([d,r,o,x])=>`<li${/Present|December 2026/.test(d)?' class="now"':''}><div class="d">${esc(d)}</div><div class="r">${esc(r)}</div><div class="o">${esc(o)}</div>${x?`<p class="x">${esc(x)}</p>`:''}</li>`).join('');
+document.getElementById('timeline').innerHTML=jobs.map(([d,r,o,id,x])=>`<li${/Present/.test(d)?' class="now"':''}><div class="d">${esc(d)}</div><div class="c"><div class="r">${esc(r)}</div><div class="o">${esc(o)}</div>${x?`<p class="x">${esc(x)}</p>`:''}${id?`<a class="lk" href="#${id}">See project ↑</a>`:''}</div></li>`).join('');
 
 const skills=[
  ["QA & Testing",["Manual QA Testing","Mobile App Testing (iOS)","Regression Testing","Bug Reporting","API Testing","TestFlight","Postman"]],

@@ -85,11 +85,10 @@ button.say{cursor:pointer}
         <h1><span style="--i:0">Hi,</span> <span style="--i:1">I’m</span> <span style="--i:2">Ilham</span> <span style="--i:3">Ripai</span> <span style="--i:4">Darmawan</span></h1>
         <p class="lede">I find the bugs that stop real users, judge AI answers for accuracy and safety, and build web apps with Laravel, PHP and MySQL. You get clear reports, exact steps to reproduce and work that follows the brief.</p>
         <div class="cta">
-          
-          <a class="btn p" href="https://www.linkedin.com/in/ilham-ripai-darmawan">LinkedIn</a>
-          <a class="btn s" href="#work">See My Work</a>
+          <a class="btn p" href="mailto:ilham.ripai@gmail.com">Email Me</a>
+          <a class="btn s" href="https://www.linkedin.com/in/ilham-ripai-darmawan">LinkedIn</a>
         </div>
-        <p class="where">Remote, GMT+7</p>
+        <p class="where">ilham.ripai@gmail.com, Remote, GMT+7</p>
       </div>
       <div class="scene" id="scene">
         <button class="say" id="say" type="button" aria-live="polite">5 bugs got loose. Tap one to catch it!</button>
@@ -268,10 +267,10 @@ footer{border-top:3px solid #ffc62e;padding-top:16px;font-size:15px;position:rel
       <div style="padding-bottom:40px">
         <h2>Open to Remote QA, AI Evaluation and Laravel Work</h2>
         <p>Based in Bogor, Indonesia (GMT+7). I work in English and Indonesian, follow written guidelines closely and report what I find with clear steps to reproduce.</p>
-        
+        <p class="mail">ilham.ripai@gmail.com</p>
         <div class="acts">
-          
-          <a class="btn p" href="https://www.linkedin.com/in/ilham-ripai-darmawan">Connect on LinkedIn</a>
+          <button class="btn p" id="copy" type="button">Copy Email</button>
+          <a class="btn s" href="https://www.linkedin.com/in/ilham-ripai-darmawan">Connect on LinkedIn</a>
         </div>
       </div>
       <svg class="bye" viewBox="0 0 340 300" aria-hidden="true">
@@ -421,6 +420,8 @@ let last=0;const loop=now=>{const dt=Math.min(.05,(now-last)/1000);last=now;
   if(seen.has('projects'))stack();if(seen.has('road'))crawl();requestAnimationFrame(loop)};
 wob(0);if(!still)requestAnimationFrame(loop);
 
+const btn=$('copy');
+if(btn)btn.addEventListener('click',async()=>{try{await navigator.clipboard.writeText('ilham.ripai@gmail.com');btn.textContent='Copied'}catch(e){btn.textContent='Select the Address Above'}setTimeout(()=>btn.textContent='Copy Email',2200)});
 }
 </script>
 </body>

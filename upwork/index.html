@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ilham Ripai Darmawan portfolio</title>
+<meta name="description" content="A one-page personal portfolio for a QA tester, AI data evaluator and Laravel developer. Visitors catch crawling ladybugs in the header, then read stacked project cards, a winding work history, skills, education and certifications. It is bright yellow, violet and pink, with a wobbly blob character holding a magnifying glass. Also known as a resume website, CV site or personal homepage.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Gabarito:wght@600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#170a26);--ink:light-dark(#24103a,#f7f0ff);--mut:light-dark(#66557a,#bdaed2);--line:light-dark(#e9e1f2,#372450);--acc:light-dark(#4b2bff,#b7a8ff);--hero:light-dark(#ffc62e,#2f1457);--pink:light-dark(#ffbdd6,#4d1b45);--chip:light-dark(#fff,#6b2a5f);--vio:#4b2bff;--yel:#ffc62e;--spring:cubic-bezier(.3,1.7,.5,1)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:28px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Figtree,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Gabarito,Figtree,system-ui,sans-serif;font-weight:800;line-height:1.05;margin:0;text-wrap:balance}
+h2{font-size:clamp(34px,5vw,52px)}
+p{margin:0}a{color:inherit}
+.band{padding-block:clamp(48px,7vw,96px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin-inline:auto}
+.btn{display:inline-flex;align-items:center;min-height:50px;padding:0 24px;border-radius:26px;font:700 16px/1 Figtree,sans-serif;text-decoration:none;border:0;cursor:pointer;background:var(--b,#24103a);color:var(--f,#fff)}
+.btn:hover{animation:jelly .7s ease}.btn:active{scale:.94}
+:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+@keyframes jelly{0%,100%{transform:none}25%{transform:scale(1.1,.88)}45%{transform:scale(.94,1.08)}65%{transform:scale(1.04,.97)}85%{transform:scale(.99,1.01)}}
+.sq{display:block;width:min(210px,50vw);height:16px;margin-top:10px;overflow:visible}
+.sq path{fill:none;stroke:var(--sqc,var(--acc));stroke-width:6;stroke-linecap:round;stroke-dasharray:100}
+@supports (animation-timeline:view()){.sq path{animation:ink linear both;animation-timeline:view();animation-range:entry 40% cover 38%}}
+@keyframes ink{from{stroke-dashoffset:92}to{stroke-dashoffset:0}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="bug" viewBox="0 0 48 48"><g stroke="#24103a" stroke-width="3" stroke-linecap="round" fill="none"><path class="lg" d="M14 17L6 12M12 25H3M14 33l-8 5"/><path class="lg b" d="M34 17l8-5M36 25h9M34 33l8 5"/><path d="M20 9l-4-6M28 9l4-6"/></g><circle cx="24" cy="12" r="8" fill="#24103a"/><ellipse cx="24" cy="27" rx="14" ry="16" fill="#ff4a5e"/><path d="M24 11a14 16 0 0 1 0 32a20 24 0 0 0 0-32" fill="#d92c47"/><path d="M24 12v30" stroke="#24103a" stroke-width="2.4"/><g fill="#24103a"><circle cx="17" cy="22" r="3"/><circle cx="31" cy="22" r="3"/><circle cx="18" cy="33" r="2.6"/><circle cx="30" cy="33" r="2.6"/></g><path d="M14 20q2-6 6-7" stroke="#ffb1bb" stroke-width="2.6" stroke-linecap="round" fill="none"/></symbol></svg>
+
+<style>
+.hero{background:var(--hero);padding-block:18px 0;position:relative;overflow:clip}
+nav{display:flex;flex-wrap:wrap;gap:4px 20px;align-items:center;justify-content:space-between}
+nav svg{width:46px;height:46px;display:block}
+nav>a:hover svg{animation:jelly .7s}
+nav div{display:flex;flex-wrap:wrap;gap:0 6px}
+nav div a{text-decoration:none;font-weight:600;font-size:16px;padding:10px 12px;border-radius:22px;transition:background-color .3s,transform .4s var(--spring)}
+nav div a:hover{background:rgba(255,255,255,.4);transform:translateY(-3px) rotate(-2deg)}
+.hg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.12fr);gap:clamp(12px,3vw,48px);align-items:center;padding-block:clamp(20px,3vw,44px) clamp(70px,8vw,110px)}
+.role{font-weight:600;margin-bottom:14px}
+h1{font-size:clamp(42px,6.4vw,82px);margin-bottom:20px}
+h1 span{display:inline-block;transform-origin:0 100%;animation:pop .9s calc(var(--i)*.09s) var(--spring) both}
+@keyframes pop{from{transform:translateY(50px) rotate(9deg) scale(.85)}to{transform:none}}
+.lede{font-size:clamp(17px,1.6vw,20px);max-width:31em}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.hero .p{--b:light-dark(#24103a,#ffc62e);--f:light-dark(#fff,#24103a)}.hero .s{--b:light-dark(#fff,#4b2f7d);--f:var(--ink)}
+.where{margin-top:16px;font-size:15.5px;font-weight:500}
+.scene{position:relative}
+.scene>svg{width:100%;height:auto;display:block;overflow:visible}
+.say{position:absolute;left:2%;top:1%;z-index:3;max-width:62%;background:#fff;color:#24103a;font-weight:700;font-size:clamp(14px,1.4vw,17px);line-height:1.3;padding:12px 18px;border-radius:24px;transform-origin:40% 120%;border:0;text-align:left;font-family:inherit}
+.say::after{content:"";position:absolute;left:38%;bottom:-13px;width:26px;height:20px;background:#fff;clip-path:polygon(0 0,100% 0,60% 100%)}
+.say.hop{animation:pop2 .6s var(--spring)}@keyframes pop2{from{transform:scale(.7) rotate(-6deg)}}
+button.say{cursor:pointer}
+.bugs button{position:absolute;left:0;top:0;width:52px;height:52px;padding:4px;border:0;background:none;cursor:pointer;z-index:2;will-change:transform;touch-action:manipulation}
+.bugs svg{width:100%;height:100%;display:block;pointer-events:none}
+.bugs button[hidden]{display:none}
+.lg{transform-origin:24px 25px;animation:walk .28s linear infinite alternate}.lg.b{animation-direction:alternate-reverse}
+@keyframes walk{from{transform:rotate(-7deg)}to{transform:rotate(7deg)}}
+.bit{position:absolute;z-index:4;width:12px;height:12px;border-radius:50%;pointer-events:none}
+.sun{transform-box:fill-box;transform-origin:center;animation:turn 40s linear infinite}@keyframes turn{to{transform:rotate(1turn)}}
+.phone{transform-box:fill-box;transform-origin:50% 100%;animation:sway 5s ease-in-out infinite alternate}@keyframes sway{from{transform:rotate(-2deg)}to{transform:rotate(3deg)}}
+.glassy{animation:peer 5.5s ease-in-out infinite}@keyframes peer{0%,100%{transform:none}30%{transform:translate(14px,-26px)}65%{transform:translate(24px,30px)}}
+.tick{stroke-dasharray:20;animation:tick 6s calc(var(--i)*.55s) infinite}@keyframes tick{0%{stroke-dashoffset:20}8%,88%{stroke-dashoffset:0}96%,100%{stroke-dashoffset:-20}}
+.lids{transform-box:fill-box;transform-origin:center;animation:blink 4.6s infinite}@keyframes blink{0%,94%,100%{transform:none}97%{transform:scaleY(.08)}}
+.jump{animation:jump .8s ease}@keyframes jump{0%,100%{transform:none}20%{transform:translateY(12px) scale(1.05,.92)}50%{transform:translateY(-46px) scale(.96,1.06)}80%{transform:translateY(5px) scale(1.03,.96)}}
+.wave{position:absolute;left:0;bottom:-1px;width:200%;height:clamp(44px,6vw,84px);animation:roll 14s linear infinite}
+.wave.k{animation-duration:22s;animation-direction:reverse;height:clamp(64px,9vw,124px)}
+@keyframes roll{to{transform:translateX(-50%)}}
+@media(max-width:660px){nav{flex-wrap:nowrap;gap:6px}nav svg{width:40px;height:40px}nav div{gap:0;justify-content:flex-end}nav div a{font-size:15px;padding:10px 7px}.hg{grid-template-columns:minmax(0,1fr);padding-top:14px}.scene{max-width:440px;width:100%;margin-inline:auto}}
+</style>
+<header class="hero band" id="top">
+  <div class="wrap">
+    <nav aria-label="Sections">
+      <a href="#top" aria-label="Back to top"><svg viewBox="0 0 46 46" aria-hidden="true"><path d="M23 3c12 0 20 8 20 20s-7 20-20 20S3 36 3 23 12 3 23 3z" fill="#4b2bff"/><g fill="#fff"><circle cx="16" cy="20" r="5"/><circle cx="30" cy="20" r="5"/></g><g fill="#24103a"><circle cx="17" cy="21" r="2.4"/><circle cx="31" cy="21" r="2.4"/></g><path d="M16 30q7 6 14 0" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg></a>
+      <div><a href="#work">Work</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div>
+    </nav>
+    <div class="hg">
+      <div>
+        <p class="role">QA Tester, AI Data Evaluator and Laravel Developer</p>
+        <h1><span style="--i:0">Hi,</span> <span style="--i:1">I’m</span> <span style="--i:2">Ilham</span> <span style="--i:3">Ripai</span> <span style="--i:4">Darmawan</span></h1>
+        <p class="lede">I find the bugs that stop real users, judge AI answers for accuracy and safety, and build web apps with Laravel, PHP and MySQL. You get clear reports, exact steps to reproduce and work that follows the brief.</p>
+        <div class="cta">
+          
+          <a class="btn p" href="#work">See My Work</a>
+          <a class="btn s" href="#skills">See My Skills</a>
+        </div>
+        <p class="where">Remote, GMT+7</p>
+      </div>
+      <div class="scene" id="scene">
+        <button class="say" id="say" type="button" aria-live="polite">5 bugs got loose. Tap one to catch it!</button>
+        <svg viewBox="0 0 600 560" aria-hidden="true">
+          <defs>
+            <linearGradient id="gb" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6a4cff"/><stop offset="1" stop-color="#4524f2"/></linearGradient>
+            <linearGradient id="gs" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#f3ecff"/></linearGradient>
+            <clipPath id="cb"><path class="blob" data-b="220,350,158,1"/></clipPath>
+            <clipPath id="cl"><circle cx="418" cy="262" r="56"/></clipPath>
+          </defs>
+          <path class="sun" id="sun" fill="#ff9cc2"/>
+          <ellipse cx="300" cy="520" rx="270" ry="20" fill="#24103a" opacity=".16"/>
+          <g class="phone">
+            <g transform="rotate(7 480 330)">
+              <rect x="398" y="142" width="172" height="352" rx="32" fill="#24103a"/>
+              <rect x="409" y="153" width="150" height="330" rx="22" fill="url(#gs)"/>
+              <rect x="456" y="162" width="56" height="12" rx="6" fill="#24103a"/>
+              <text x="426" y="204" font-family="Gabarito,sans-serif" font-weight="800" font-size="20" fill="#24103a">Test Plan</text>
+              <g id="ticks"></g>
+            </g>
+          </g>
+          <g id="hero-guy">
+            <path d="M160 490v30M282 490v30" stroke="#3716cf" stroke-width="30" stroke-linecap="round"/>
+            <path class="blob" data-b="220,350,158,1" fill="url(#gb)"/>
+            <g clip-path="url(#cb)"><ellipse cx="180" cy="300" rx="190" ry="190" fill="none" stroke="#3614cc" stroke-width="70" opacity=".55" transform="translate(28 34)"/><path d="M92 300q14-70 78-92" stroke="#a594ff" stroke-width="15" stroke-linecap="round" fill="none"/></g>
+            <g class="face"><g class="lids"><ellipse cx="184" cy="312" rx="33" ry="37" fill="#fff"/><ellipse cx="274" cy="312" rx="33" ry="37" fill="#fff"/><g class="pu"><circle cx="184" cy="314" r="17" fill="#24103a"/><circle cx="190" cy="307" r="5.5" fill="#fff"/></g><g class="pu"><circle cx="274" cy="314" r="17" fill="#24103a"/><circle cx="280" cy="307" r="5.5" fill="#fff"/></g></g>
+            <ellipse cx="142" cy="362" rx="20" ry="12" fill="#ff7fb0"/><ellipse cx="312" cy="362" rx="20" ry="12" fill="#ff7fb0"/>
+            <path d="M196 368q32 46 66 0z" fill="#24103a"/><path d="M212 385q17 12 34 0q-6-7-17-7t-17 7z" fill="#ff5d7e"/></g>
+            <g class="glassy">
+              <path d="M340 412q42 8 42-52" fill="none" stroke="#5a3bff" stroke-width="30" stroke-linecap="round"/>
+              <path d="M388 314l-16 44" stroke="#24103a" stroke-width="17" stroke-linecap="round"/>
+              <circle cx="418" cy="262" r="56" fill="#fff"/>
+              <g clip-path="url(#cl)"><rect x="356" y="200" width="124" height="124" fill="#e7f6ff"/><path d="M362 292h112M362 236h40" stroke="#d6cbea" stroke-width="12" stroke-linecap="round"/><use href="#bug" x="374" y="216" width="92" height="92"/></g>
+              <circle cx="418" cy="262" r="56" fill="none" stroke="#24103a" stroke-width="13"/><path d="M384 244q9-20 28-23" stroke="#fff" stroke-width="7" stroke-linecap="round" fill="none"/>
+              <circle cx="380" cy="358" r="19" fill="#6a4cff"/>
+            </g>
+          </g>
+        </svg>
+        <div class="bugs" id="bugs"></div>
+      </div>
+    </div>
+  </div>
+  <svg class="wave k" viewBox="0 0 2400 100" preserveAspectRatio="none" aria-hidden="true"><path fill="var(--pink)" d="M0 50q150-60 300 0t300 0t300 0t300 0t300 0t300 0t300 0t300 0V101H0z"/></svg>
+  <svg class="wave" viewBox="0 0 2400 100" preserveAspectRatio="none" aria-hidden="true"><path fill="var(--bg)" d="M0 50q100-70 200 0t200 0t200 0t200 0t200 0t200 0t200 0t200 0t200 0t200 0t200 0t200 0V101H0z"/></svg>
+</header>
+
+<style>
+.sec>.wrap>h2{margin-bottom:0}.sec .sq{margin-bottom:clamp(26px,4vw,44px)}
+.at{display:block}
+.card{position:sticky;top:var(--t,24px);display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:20px clamp(20px,4vw,56px);align-items:center;margin-bottom:26px;padding:clamp(24px,4vw,52px);border-radius:clamp(28px,4vw,48px);background:var(--c);color:var(--k);transform-origin:50% 0;box-shadow:0 -10px 30px -18px rgba(36,16,58,.5)}
+.t0{--c:light-dark(#ffc62e,#f4b91f);--k:#24103a;--h:rgba(255,255,255,.5)}.t1{--c:#4b2bff;--k:#fff;--h:rgba(255,255,255,.17)}.t2{--c:light-dark(#ffbdd6,#f5a6c5);--k:#24103a;--h:rgba(255,255,255,.55)}
+.card h3{font-size:clamp(27px,3.4vw,42px);margin:10px 0 14px}
+.meta{font-weight:600;font-size:15.5px}
+.card p{max-width:42em}
+.tags{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:18px 0 0}
+.tags li{font-size:14.5px;font-weight:600;padding:5px 13px;border-radius:18px;background:var(--h);transition:transform .45s var(--spring)}
+.tags li:hover{transform:translateY(-4px) rotate(-3deg)}
+.find{display:flex;gap:16px;align-items:center;margin-top:18px;padding:14px 20px;background:var(--h);border-radius:24px;max-width:42em}
+.find strong{font:800 clamp(34px,4vw,48px)/1 Gabarito,sans-serif;flex:none}
+.pic{width:100%;max-width:380px;justify-self:center;height:auto;display:block;overflow:visible;transition:transform .6s var(--spring)}
+.card:hover .pic{transform:scale(1.05) rotate(-2deg)}
+.pic *{transform-box:fill-box}
+.a-hand{transform-box:view-box!important;transform-origin:160px 120px;animation:late 5s cubic-bezier(.6,0,.2,1) infinite}@keyframes late{0%,18%{transform:rotate(0)}55%,88%{transform:rotate(210deg)}100%{transform:rotate(360deg)}}
+.a-ring{transform-origin:center;animation:ringing .5s 6 alternate ease-in-out;animation-iteration-count:infinite}@keyframes ringing{from{transform:rotate(-2.5deg)}to{transform:rotate(2.5deg)}}
+.a-dot{animation:dot 1.2s calc(var(--i)*.16s) ease-in-out infinite}@keyframes dot{0%,60%,100%{transform:none}30%{transform:translateY(-10px)}}
+.a-star{transform-origin:center;animation:star 4.5s calc(var(--i)*.28s) infinite var(--spring)}@keyframes star{0%{transform:scale(.45) rotate(-70deg)}14%,86%{transform:none}100%{transform:scale(.45)}}
+.a-line{transform-origin:0 50%;animation:type 5s calc(var(--i)*.35s) infinite ease-out}@keyframes type{0%{transform:scaleX(.08)}18%,85%{transform:none}100%{transform:scaleX(.08)}}
+.a-flip{transform-origin:center;animation:flip 5s infinite ease-in-out}@keyframes flip{0%,40%,100%{transform:none}50%{transform:scaleX(.05)}60%,90%{transform:none}}
+.a-flow{stroke-dasharray:1 18;animation:flow 1s linear infinite}@keyframes flow{to{stroke-dashoffset:-19}}
+.a-paper{animation:paper 4s infinite ease-in-out}@keyframes paper{0%,15%{transform:translateY(-34px)}60%,90%{transform:none}100%{transform:translateY(-34px)}}
+.a-node{transform-origin:center;animation:node 3.6s calc(var(--i)*.4s) infinite var(--spring)}@keyframes node{0%,30%,100%{transform:none}12%{transform:scale(1.28)}}
+.a-ecg{stroke-dasharray:100;animation:ecg 2.6s linear infinite}@keyframes ecg{0%{stroke-dashoffset:100}60%{stroke-dashoffset:0}100%{stroke-dashoffset:-100}}
+.a-fix{transform-origin:85% 85%;animation:fix 1.6s ease-in-out infinite alternate}@keyframes fix{from{transform:rotate(-16deg)}to{transform:rotate(18deg)}}
+@media(max-width:660px){.card{grid-template-columns:minmax(0,1fr)}.pic{order:-1;max-width:210px;justify-self:start}}
+</style>
+<section class="band sec" id="work">
+  <div class="wrap">
+    <h2>Selected Work</h2><svg class="sq" viewBox="0 0 210 16" aria-hidden="true"><path pathLength="100" d="M4 9q17-14 34 0t34 0t34 0t34 0t34 0t32 0"/></svg>
+    <div id="projects"></div>
+  </div>
+</section>
+
+<style>
+#experience{padding-top:12px}
+.road{position:relative;--rw:clamp(76px,16vw,220px)}
+.road>svg{position:absolute;left:0;top:0;width:var(--rw);height:100%;overflow:visible}
+.road path{fill:none;stroke-linecap:round}
+.road ol{list-style:none;margin:0;padding:0 0 0 calc(var(--rw) + clamp(14px,3vw,40px))}
+.road li{padding-bottom:34px;transition:transform .5s var(--spring)}
+.road li:last-child{padding-bottom:0}
+.road li:hover{transform:translateX(8px)}
+.road .d{display:inline-block;font-size:15px;font-weight:700;padding:3px 13px;border-radius:16px;background:var(--pink)}
+.road .now .d{background:var(--vio);color:#fff}
+.road h3{font-size:clamp(21px,2.4vw,28px);margin:9px 0 3px}
+.road .o{color:var(--mut)}
+.road .x{margin-top:6px;max-width:44em}
+.lk{display:inline-block;padding:7px 0;font-weight:700;color:var(--acc);text-decoration:underline wavy transparent 2px;text-underline-offset:5px;transition:text-decoration-color .3s}.lk:hover{text-decoration-color:currentColor}
+.stop{fill:var(--bg);stroke:var(--line);stroke-width:6;transition:fill .4s,stroke .4s,r .5s var(--spring)}.stop.on{fill:var(--yel);stroke:var(--vio);r:13px}
+</style>
+<section class="band sec" id="experience">
+  <div class="wrap">
+    <h2>Experience</h2><svg class="sq" viewBox="0 0 210 16" aria-hidden="true"><path pathLength="100" d="M4 9q17-14 34 0t34 0t34 0t34 0t34 0t32 0"/></svg>
+    <div class="road" id="road"><svg aria-hidden="true"><path id="r0" stroke="var(--line)" stroke-width="16"/><path id="r1" stroke="var(--yel)" stroke-width="16"/><g id="stops"></g><g id="crawler"><use href="#bug" x="-27" y="-27" width="54" height="54"/></g></svg><ol id="timeline"></ol></div>
+  </div>
+</section>
+
+<style>
+.pinky{background:var(--pink);position:relative;--sqc:light-dark(#4b2bff,#ffc62e)}
+.top{position:absolute;left:0;right:0;top:0;height:clamp(30px,5vw,64px);overflow:clip;transform:translateY(-99%)}
+.top .wave{height:100%}
+.sk{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:34px clamp(24px,4vw,56px)}
+.sk h3{font-size:24px;margin-bottom:14px}
+.sk ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:9px}
+.sk li{font-size:15.5px;font-weight:600;padding:8px 16px;border-radius:22px;background:var(--chip);transition:background-color .3s,color .3s}
+.sk li.in{animation:toss .85s calc(var(--i)*45ms) var(--spring) backwards}
+@keyframes toss{from{transform:translateY(46px) rotate(var(--r)) scale(.7)}}
+.sk li:hover{background:var(--vio);color:#fff;animation:jelly .7s}
+#experience{padding-bottom:clamp(100px,12vw,170px)}
+</style>
+<section class="band sec pinky" id="skills">
+  <div class="top" aria-hidden="true"><svg class="wave" viewBox="0 0 2400 100" preserveAspectRatio="none"><path fill="var(--pink)" d="M0 50q150-70 300 0t300 0t300 0t300 0t300 0t300 0t300 0t300 0V101H0z"/></svg></div>
+  <div class="wrap">
+    <h2>Skills</h2><svg class="sq" viewBox="0 0 210 16" aria-hidden="true"><path pathLength="100" d="M4 9q17-14 34 0t34 0t34 0t34 0t34 0t32 0"/></svg>
+    <div class="sk" id="skillgrid"></div>
+  </div>
+</section>
+
+<style>
+#education{padding-bottom:clamp(110px,13vw,190px)}
+.ed{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:36px clamp(24px,5vw,80px)}
+.deg h3{font-size:clamp(25px,2.8vw,34px);margin-bottom:10px}
+.deg p{color:var(--mut)}
+.cap{width:min(200px,50%);height:auto;margin-top:22px;display:block;overflow:visible}
+.cap .t{transform-box:fill-box;transform-origin:50% 0;animation:swing 2.2s ease-in-out infinite alternate}@keyframes swing{from{transform:rotate(-14deg)}to{transform:rotate(16deg)}}
+.cap .h{animation:toss2 4.4s ease-in-out infinite}@keyframes toss2{0%,60%,100%{transform:none}72%{transform:translateY(-22px) rotate(-5deg)}86%{transform:translateY(3px)}}
+.cert{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.cert li{display:flex;gap:14px;align-items:center;padding:14px 20px;border-radius:24px;font-weight:500;background:linear-gradient(var(--yel),var(--yel)) 0/0 100% no-repeat var(--line);transition:background-size .55s cubic-bezier(.3,.8,.3,1),color .3s}
+.cert li:hover{background-size:100% 100%;color:#24103a}
+.cert svg{width:34px;height:34px;flex:none;transition:rotate .8s var(--spring)}.cert li:hover svg{rotate:180deg}
+@supports (animation-timeline:view()){.cert li{animation:side linear backwards;animation-timeline:view();animation-range:entry 0% cover 26%}}
+@keyframes side{from{transform:translateX(calc(var(--s)*46px))}}
+@media(max-width:660px){.ed{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band sec" id="education" style="overflow:clip">
+  <div class="wrap ed">
+    <div class="deg">
+      <h2>Education</h2><svg class="sq" viewBox="0 0 210 16" aria-hidden="true"><path pathLength="100" d="M4 9q17-14 34 0t34 0t34 0t34 0t34 0t32 0"/></svg>
+      <h3>Bachelor of Information Systems</h3>
+      <p>Kesatuan Institute of Business and Informatics, Bogor, 2020–2024</p>
+      <svg class="cap" viewBox="0 0 200 130" aria-hidden="true"><g class="h"><path d="M50 62v34q50 30 100 0V62z" fill="#3716cf"/><path d="M100 18L4 58l96 40 96-40z" fill="#5a3bff"/><path d="M100 18L4 58l96 40z" fill="#6f53ff"/><circle cx="100" cy="58" r="6" fill="#ffc62e"/><path d="M100 58l66 14" stroke="#ffc62e" stroke-width="5" stroke-linecap="round"/><g class="t"><path d="M166 72v30" stroke="#ffc62e" stroke-width="5" stroke-linecap="round"/><path d="M158 100h16l4 24h-24z" fill="#ffc62e"/></g></g></svg>
+    </div>
+    <div>
+      <h2>Certifications</h2><svg class="sq" viewBox="0 0 210 16" aria-hidden="true"><path pathLength="100" d="M4 9q17-14 34 0t34 0t34 0t34 0t34 0t32 0"/></svg>
+      <ul class="cert" id="certs"></ul>
+    </div>
+  </div>
+</section>
+
+<style>
+#contact{background:var(--vio);color:#fff;position:relative;padding-top:clamp(20px,3vw,40px);padding-bottom:24px}
+#contact :focus-visible{outline-color:#ffc62e}
+.ct{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:24px clamp(24px,5vw,72px);align-items:end}
+#contact p{max-width:36em;margin-top:18px}
+#contact .mail{font:800 clamp(22px,3vw,34px)/1.2 Gabarito,sans-serif;overflow-wrap:anywhere;margin-top:26px}
+.acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
+.acts .p{--b:#ffc62e;--f:#24103a}.acts .s{--b:#fff;--f:#24103a}
+.bye{width:100%;max-width:340px;height:auto;display:block;justify-self:center;overflow:visible;margin-bottom:-24px}
+.hand{transform-box:view-box;transform-origin:262px 226px;animation:hello 1.5s ease-in-out infinite alternate}@keyframes hello{from{transform:rotate(-14deg)}to{transform:rotate(20deg)}}
+footer{border-top:3px solid #ffc62e;padding-top:16px;font-size:15px;position:relative;z-index:1;background:var(--vio)}
+@media(max-width:660px){.ct{grid-template-columns:minmax(0,1fr)}.bye{max-width:230px}}
+</style>
+<section class="band" id="contact">
+  <div class="top" aria-hidden="true"><svg class="wave" viewBox="0 0 2400 100" preserveAspectRatio="none"><path fill="var(--vio)" d="M0 50q150-70 300 0t300 0t300 0t300 0t300 0t300 0t300 0t300 0V101H0z"/></svg></div>
+  <div class="wrap">
+    <div class="ct">
+      <div style="padding-bottom:40px">
+        <h2>Open to Remote QA, AI Evaluation and Laravel Work</h2>
+        <p>Based in Bogor, Indonesia (GMT+7). I work in English and Indonesian, follow written guidelines closely and report what I find with clear steps to reproduce.</p>
+        
+        <p class="mail">Message me on Upwork to talk about your project.</p>
+      </div>
+      <svg class="bye" viewBox="0 0 340 300" aria-hidden="true">
+        <g class="hand"><path d="M262 226q46-20 40-88" fill="none" stroke="#f0ae12" stroke-width="28" stroke-linecap="round"/><circle cx="301" cy="130" r="20" fill="#ffc62e"/></g>
+        <path class="blob" data-b="165,200,118,4" fill="#ffc62e"/>
+        <path d="M74 176q10-46 54-66" stroke="#ffe9a8" stroke-width="12" stroke-linecap="round" fill="none"/>
+        <g class="lids"><ellipse cx="136" cy="176" rx="25" ry="28" fill="#fff"/><ellipse cx="204" cy="176" rx="25" ry="28" fill="#fff"/><g class="pu"><circle cx="136" cy="178" r="13" fill="#24103a"/><circle cx="141" cy="172" r="4" fill="#fff"/></g><g class="pu"><circle cx="204" cy="178" r="13" fill="#24103a"/><circle cx="209" cy="172" r="4" fill="#fff"/></g></g>
+        <ellipse cx="104" cy="214" rx="16" ry="9" fill="#ff8a6b"/><ellipse cx="236" cy="214" rx="16" ry="9" fill="#ff8a6b"/><path d="M146 218q24 34 50 0z" fill="#24103a"/>
+      </svg>
+    </div>
+    <footer>© 2026 Ilham Ripai Darmawan</footer>
+  </div>
+</section>
+
+<script>
+{
+const $=i=>document.getElementById(i),all=(s,r=document)=>[...r.querySelectorAll(s)];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+
+const projects=[
+ {y:"December 2026",r:"Freelance QA Tester",o:"Upwork Client · Remote",t:"Pre-Release iOS Services Marketplace App",
+  d:"Ran the client’s 17-step test plan through TestFlight on customer and professional accounts: sign-up, onboarding, service listings, task posting, proposals, the job flow and in-app messaging. After the developer pushed fixes, I retested the same flows and isolated new defects. The report came in English, with results per step, steps to reproduce and more than 200 labelled screenshots.",
+  f:["+7 h","A time zone error moved every task time by seven hours, which stopped customers from accepting proposals."],
+  g:"Manual Testing · Regression Testing · Bug Reporting · TestFlight · iOS"},
+ {y:"October 2026 – Present",r:"Language Specialist and Video Fraud Detection Analyst",o:"iMerit · Remote Contractor",t:"AI Data Quality",
+  d:"Rate conversations between customers and an AI assistant in Chinese (Simplified) for accuracy, relevance, safety and helpfulness, and classify user intent, after passing the Chinese Intent and Helpfulness Classification qualification. Before that, reviewed short first-person videos for fraud, capture errors and data quality issues in data used to train AI-powered robots.",
+  g:"AI Response Evaluation · Intent Classification · Video Fraud Detection · Data Annotation"},
+ {y:"February – October 2026",r:"IT Systems Specialist",o:"iDE Tax & Legal Consultants",t:"Bilingual Article System and Tax Calculators",
+  d:"Built a Laravel article management system in Indonesian and English, with Quill.js editing, image and PDF uploads and DeepL translation, synced to the public website as JSON. On the public site: article pages, an image lightbox, PDF preview with PDF.js and share buttons. Also built interactive calculators for PPh 21 TER, PPh 21 Masa, Corporate Income Tax, PPh 23 and PPh 4(2), and handled PPh and PPN calculations and document conversion for tax reporting and archives.",
+  g:"Laravel · PHP · MySQL · Quill.js · PDF.js · DeepL API"},
+ {y:"July 2025 – January 2026",r:"IT Support",o:"Kreston Indonesia",t:"Office IT Operations and Internal Websites",
+  d:"Kept the office running day to day: employee laptops, hardware and software assets, network configuration, printers and the equipment for meetings, training and seminars. Developed and maintained the firm’s Laravel-based websites, inspected hardware and wrote the daily hardware damage report in the IT log book.",
+  g:"IT Asset Management · Network Configuration · Hardware Support · Laravel · Documentation"},
+ {y:"February – June 2024",r:"SPBE Analyst",o:"Ministry of Public Works and Housing (PUPR)",t:"Electronic Government System (SPBE) Audit",
+  d:"Audited electronic government systems to find inefficiencies, wrote SOPs and designed network topologies for the Competency Development Center PUPR Region IV in Bandung, and supported its events and training.",
+  g:"System Analysis · SOPs · Network Design"},
+ {y:"March – June 2023",r:"Full Stack Developer",o:"Indonesian Red Cross Hospital Bogor",t:"Hardware Damage Reporting Website",
+  d:"Built a Laravel website where staff record hardware damage in one structured place, alongside hardware maintenance and technical documentation.",
+  g:"Laravel · PHP · MySQL"}
+];
+
+const jobs=[
+ ["December 2026","QA Tester – iOS Mobile App","Upwork · Freelance, Remote","p-qa"],
+ ["November 2026 – Present","Language Specialist – Chinese (Simplified)","iMerit · Remote Contractor","p-ai"],
+ ["October – November 2026","Video Fraud Detection Analyst","iMerit · Remote Contractor","p-ai"],
+ ["February – October 2026","IT Systems Specialist","iDE Tax & Legal Consultants","p-ide"],
+ ["July 2025 – January 2026","IT Support","Kreston Indonesia","p-kreston"],
+ ["February – June 2024","SPBE Analyst (Electronic-Based Government System)","Ministry of Public Works and Housing (PUPR)","p-spbe"],
+ ["March – June 2023","Full Stack Developer","Indonesian Red Cross Hospital Bogor","p-pmi"],
+ ["October – December 2018","IT Support","Indonesian Red Cross Hospital Bogor","","Hardware maintenance, software installation and network troubleshooting with the hospital information system (SIMRS) team."]
+];
+
+const skills=[
+ ["QA & Testing",["Manual QA Testing","Mobile App Testing (iOS)","Regression Testing","Bug Reporting","API Testing","TestFlight","Postman"]],
+ ["AI & Data Quality",["AI Response Evaluation","Intent Classification","Video Fraud Detection","Visual Data Review","Data Annotation","Quality Review","Classification Guidelines","Attention to Detail"]],
+ ["Development",["PHP","Laravel","MySQL","HTML","CSS","Git","UI/UX Design","Figma","Technical Writing"]],
+ ["IT Support",["IT Asset and Service Management","Printer and Hardware Support","Laptop Maintenance","Network Troubleshooting","Data Management and Documentation"]],
+ ["Software",["Microsoft Office","Microsoft 365","Google Workspace","Visual Studio Code"]],
+ ["Languages",["Indonesian (Fluent)","English (TOEFL PBT: 470)"]]
+];
+
+const certs=["BNSP Certified Junior Network Administrator","MSIB Internship Program (Batch 6), Ministry of Public Works and Housing · 424 hours","UI/UX Workshop Using Figma","DATCAMP VOL 2 – Data Science Bootcamp","Study Excursion with Information System (SE’IS)","Claude for Professionals & Business Owners: From Basic Prompting to Creating Artifacts, Decks, and Ready-to-Use Reports"];
+
+
+const D='#24103a',starD='M0-15l4.4 9.6L15-4 7.3 3.4 9.3 14 0 8.8-9.3 14-7.3 3.4-15-4l10.6-1.4z';
+const pics=[
+`<g class="a-ring"><path d="M92 44l-24-20M228 44l24-20" stroke="${D}" stroke-width="16" stroke-linecap="round"/><path d="M104 196l-16 26M216 196l16 26" stroke="${D}" stroke-width="13" stroke-linecap="round"/><circle cx="160" cy="120" r="94" fill="#4b2bff"/><circle cx="160" cy="120" r="76" fill="#fff"/>${[0,1,2,3,4,5,6,7,8,9,10,11].map(i=>`<path d="M160 52v${i%3?7:13}" transform="rotate(${i*30} 160 120)" stroke="${D}" stroke-width="5" stroke-linecap="round" style="transform-box:view-box"/>`).join('')}<path d="M160 120L190 68" stroke="#d9cdf0" stroke-width="10" stroke-linecap="round"/><path class="a-hand" d="M160 120L190 68" stroke="#ff4a5e" stroke-width="10" stroke-linecap="round"/><path d="M160 120V62" stroke="${D}" stroke-width="7" stroke-linecap="round"/><circle cx="160" cy="120" r="9" fill="${D}"/></g>`,
+`<path d="M34 18h150a24 24 0 0 1 24 24v36a24 24 0 0 1-24 24H70l-28 24v-24h-8a24 24 0 0 1-24-24V42a24 24 0 0 1 24-24z" fill="#ffc62e"/><text x="109" y="74" text-anchor="middle" font-size="38" font-weight="700" fill="${D}">你好</text><path d="M146 116h138a24 24 0 0 1 24 24v26a24 24 0 0 1-24 24h-8v22l-26-22H146a24 24 0 0 1-24-24v-26a24 24 0 0 1 24-24z" fill="#fff"/>${[0,1,2].map(i=>`<circle class="a-dot" style="--i:${i}" cx="${185+i*30}" cy="155" r="9" fill="#4b2bff"/>`).join('')}${[0,1,2,3,4].map(i=>`<g transform="translate(${30+i*38} 226)"><path class="a-star" style="--i:${i}" d="${starD}" fill="#ffbdd6"/></g>`).join('')}`,
+`<g transform="rotate(-7 90 120)"><rect x="20" y="26" width="136" height="186" rx="18" fill="#fff"/><text x="40" y="70" font-family="Gabarito,sans-serif" font-weight="800" font-size="32" fill="#4b2bff">ID</text>${[96,72,96,84,54].map((w,i)=>`<rect x="40" y="${92+i*21}" width="${w}" height="9" rx="4.5" fill="#d9cdf0"/>`).join('')}</g><g transform="rotate(6 230 130)"><rect x="162" y="40" width="136" height="186" rx="18" fill="${D}"/><text class="a-flip" x="182" y="84" font-family="Gabarito,sans-serif" font-weight="800" font-size="32" fill="#ffc62e">EN</text>${[96,80,92,70,60].map((w,i)=>`<rect class="a-line" style="--i:${i}" x="182" y="${106+i*21}" width="${w}" height="9" rx="4.5" fill="#ff9cc2"/>`).join('')}</g><circle cx="160" cy="128" r="25" fill="#4b2bff"/><path d="M149 128h21M163 119l9 9-9 9" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>`,
+`<path d="M86 96q0 60 74 60t74-46" fill="none" stroke="${D}" stroke-width="7"/><path class="a-flow" d="M86 96q0 60 74 60t74-46" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round"/><rect x="26" y="20" width="122" height="82" rx="12" fill="${D}"/><rect x="35" y="29" width="104" height="64" rx="6" fill="#4b2bff"/><path d="M52 52l12 10-12 10M72 74h22" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M12 102h150l-9 15H21z" fill="#fff"/><g><rect x="196" y="62" width="104" height="56" rx="14" fill="#fff"/><rect x="212" y="34" width="72" height="34" rx="6" fill="${D}"/><circle cx="284" cy="78" r="5" fill="#ff4a5e"/><g class="a-paper"><rect x="216" y="104" width="64" height="60" rx="5" fill="#ff9cc2"/><path d="M228 126h40M228 140h28" stroke="${D}" stroke-width="5" stroke-linecap="round"/></g><rect x="206" y="94" width="84" height="14" rx="7" fill="${D}"/></g><rect x="112" y="182" width="96" height="36" rx="16" fill="#4b2bff"/><path d="M130 182v-22M190 182v-22" stroke="#4b2bff" stroke-width="7" stroke-linecap="round"/><circle cx="136" cy="200" r="5" fill="#ffc62e"/><circle cx="154" cy="200" r="5" fill="#fff"/>`,
+`<path d="M160 60V112M60 176V128q0-16 16-16h168q16 0 16 16v48M160 112v64" fill="none" stroke="#fff" stroke-width="7"/><path class="a-flow" d="M160 60V112M160 112H76q-16 0-16 16v48M160 112h84q16 0 16 16v48M160 112v64" fill="none" stroke="#ffc62e" stroke-width="10" stroke-linecap="round"/><g class="a-node" style="--i:0"><rect x="112" y="10" width="96" height="62" rx="16" fill="#ffc62e"/><path d="M130 31h42M130 51h42" stroke="${D}" stroke-width="7" stroke-linecap="round"/><circle cx="190" cy="31" r="5" fill="#ff4a5e"/><circle cx="190" cy="51" r="5" fill="#4b2bff"/></g>${[60,160,260].map((x,i)=>`<g class="a-node" style="--i:${i+1}"><circle cx="${x}" cy="190" r="35" fill="${['#ffbdd6','#fff','#ffbdd6'][i]}"/><path d="M${x-13} 191l10 10 18-20" stroke="${D}" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>`).join('')}`,
+`<path d="M136 176h48l8 34h-64z" fill="#3716cf"/><rect x="100" y="206" width="120" height="16" rx="8" fill="${D}"/><rect x="34" y="18" width="232" height="164" rx="24" fill="${D}"/><rect x="48" y="32" width="204" height="136" rx="14" fill="#4b2bff"/><path d="M62 104h176" stroke="#7a62ff" stroke-width="6" stroke-linecap="round"/><path class="a-ecg" pathLength="100" d="M62 104h44l14-34 22 66 18-48 10 16h68" fill="none" stroke="#ffc62e" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/><g transform="rotate(38 246 40)"><rect x="206" y="24" width="84" height="32" rx="16" fill="#ffc62e"/><rect x="234" y="24" width="28" height="32" fill="#ffe39a"/><g fill="${D}"><circle cx="243" cy="35" r="2.4"/><circle cx="253" cy="35" r="2.4"/><circle cx="243" cy="45" r="2.4"/><circle cx="253" cy="45" r="2.4"/></g></g><g class="a-fix"><path d="M222 138l58 62" stroke="#fff" stroke-width="19" stroke-linecap="round"/><path d="M232 146a25 25 0 1 1-10-42l-8 17 12 11 16-9a25 25 0 0 1-10 23z" fill="#fff"/></g>`];
+const ids=['p-qa','p-ai','p-ide','p-kreston','p-spbe','p-pmi'],tone=[0,1,2,0,1,2];
+$('projects').innerHTML=projects.map((p,i)=>`<span class="at" id="${ids[i]}"></span><article class="card t${tone[i]}">
+ <div><p class="meta">${esc(p.r)}, ${esc(p.o.replace(' · ',', '))}<br>${esc(p.y)}</p><h3>${esc(p.t)}</h3><p>${esc(p.d)}</p>${p.f?`<div class="find"><strong>${esc(p.f[0])}</strong><span>${esc(p.f[1])}</span></div>`:''}<ul class="tags">${p.g.split(' · ').map(g=>`<li>${esc(g)}</li>`).join('')}</ul></div>
+ <svg class="pic" viewBox="0 0 320 240" aria-hidden="true">${pics[i]}</svg></article>`).join('');
+$('timeline').innerHTML=jobs.map(([d,r,o,id,x])=>`<li${/Present/.test(d)?' class="now"':''}><span class="d">${esc(d)}</span><h3>${esc(r)}</h3><div class="o">${esc(o.replace(' · ',', '))}</div>${x?`<p class="x">${esc(x)}</p>`:''}${id?`<a class="lk" href="#${id}">See Project</a>`:''}</li>`).join('');
+$('skillgrid').innerHTML=skills.map(([h,l])=>`<div><h3>${esc(h)}</h3><ul>${l.map((s,i)=>`<li style="--i:${i};--r:${(i*47%50)-25}deg">${esc(s)}</li>`).join('')}</ul></div>`).join('');
+$('certs').innerHTML=certs.map((c,i)=>`<li style="--s:${i%2?-1:1}"><svg viewBox="-17 -17 34 34" aria-hidden="true"><path d="${starD}" fill="${i%2?'#ff7fb0':'#5a3bff'}" stroke="${i%2?'#ff7fb0':'#5a3bff'}" stroke-width="4" stroke-linejoin="round"/></svg>${esc(c)}</li>`).join('');
+$('ticks').innerHTML=[92,70,84,60,78,66].map((w,i)=>`<circle cx="438" cy="${238+i*38}" r="12" fill="${i==3?'#ff4a5e':'#4b2bff'}"/><path class="tick" style="--i:${i}" d="${i==3?`M433 ${347}l10 10m0-10l-10 10`:`M432 ${238+i*38}l4 5 8-9`}" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><rect x="460" y="${233+i*38}" width="${w}" height="10" rx="5" fill="#d9cdf0"/>`).join('');
+$('sun').setAttribute('d',Array.from({length:97},(_,i)=>{const a=i/96*Math.PI*2,r=236+13*Math.sin(a*12);return(i?'L':'M')+(310+r*Math.cos(a)).toFixed(1)+' '+(270+r*Math.sin(a)).toFixed(1)}).join('')+'Z');
+
+/* wobbling bodies */
+const blobs=all('.blob').map(el=>({el,b:el.dataset.b.split(',').map(Number)}));
+const wob=t=>blobs.forEach(({el,b:[cx,cy,r,s]})=>{
+  const n=9,p=Array.from({length:n},(_,i)=>{const a=i/n*Math.PI*2,k=r*1.05*(1+.045*Math.sin(t*1.5+i*1.7+s)+.03*Math.sin(t*.9+i*2.9));return[cx+k*Math.cos(a),cy+k*Math.sin(a)]});
+  const m=i=>[(p[i%n][0]+p[(i+1)%n][0])/2,(p[i%n][1]+p[(i+1)%n][1])/2].map(v=>v.toFixed(1)).join(' ');
+  el.setAttribute('d','M'+m(n-1)+p.map((q,i)=>`Q${q[0].toFixed(1)} ${q[1].toFixed(1)} ${m(i)}`).join('')+'Z');
+});
+
+/* loose bugs */
+const scene=$('scene'),say=$('say'),N=5;let caught=0,ptr=null,ptrAt=-9e9;
+$('bugs').innerHTML=Array.from({length:N},(_,i)=>`<button type="button" aria-label="Catch bug ${i+1}"><svg viewBox="0 0 48 48" aria-hidden="true"><use href="#bug"/></svg></button>`).join('');
+const paths=[[.5,.9,.44,.05,.5,1,0],[.86,.2,.12,.12,.6,2,1],[.1,.62,.09,.26,.55,2,3],[.6,.12,.2,.05,.7,2,4.4],[.3,.94,.26,.03,.4,2,2]];
+const bugs=all('button',$('bugs')).map((el,i)=>({el,p:paths[i],t:i*3,hold:false,x:0,y:0}));
+const place=(b,dt,W,H)=>{const[cx,cy,ax,ay,sp,f,ph]=b.p;if(!b.hold)b.t+=dt*sp;
+  const at=u=>[W*(cx+ax*Math.sin(u+ph)),H*(cy+ay*Math.sin(u*f+ph*1.3))];
+  const[x,y]=at(b.t),[u,v]=at(b.t+.03);b.x=x;b.y=y;
+  b.el.style.transform=`translate(${x-26}px,${y-26}px) rotate(${Math.atan2(v-y,u-x)*57.3+90}deg)`};
+const talk=s=>{say.textContent=s;say.classList.remove('hop');void say.offsetWidth;say.classList.add('hop')};
+bugs.forEach(b=>{
+  for(const e of['pointerenter','focus'])b.el.addEventListener(e,()=>b.hold=true);
+  for(const e of['pointerleave','blur'])b.el.addEventListener(e,()=>b.hold=false);
+  b.el.addEventListener('click',()=>{
+    const next=bugs.find(o=>o!==b&&!o.el.hidden);b.el.hidden=true;caught++;
+    if(!still)for(let i=0;i<14;i++){const s=document.createElement('i');s.className='bit';s.style.cssText=`left:${b.x-6}px;top:${b.y-6}px;background:${['#ff4a5e','#4b2bff','#fff','#ff9cc2'][i%4]}`;scene.append(s);const a=i/14*6.28,d=50+Math.random()*60;s.animate([{transform:'none'},{transform:`translate(${Math.cos(a)*d}px,${Math.sin(a)*d}px) scale(1.1)`,offset:.45},{transform:`translate(${Math.cos(a)*d*1.2}px,${Math.sin(a)*d+70}px) scale(0)`}],{duration:900,easing:'cubic-bezier(.2,.7,.4,1)'}).onfinish=()=>s.remove()}
+    const g=$('hero-guy');g.classList.remove('jump');void g.getBoundingClientRect();g.classList.add('jump');
+    if(caught<N){talk(`Got it! ${N-caught} ${N-caught>1?'bugs':'bug'} left.`);if(document.activeElement===b.el||document.activeElement===document.body)next.el.focus({preventScroll:true}),next.hold=false}
+    else{talk('All clear! Tap here to play again.');say.focus({preventScroll:true})}
+  });
+});
+say.addEventListener('click',()=>{if(caught<N)return;caught=0;bugs.forEach(b=>{b.el.hidden=false;b.hold=false});talk('5 bugs got loose. Tap one to catch it!')});
+
+/* eyes follow the pointer, or the nearest loose bug */
+addEventListener('pointermove',e=>{ptr=[e.clientX,e.clientY];ptrAt=performance.now()},{passive:true});
+const eyes=all('.pu').map(el=>({el,eye:el.parentNode.querySelectorAll('ellipse')[[...el.parentNode.querySelectorAll('.pu')].indexOf(el)],x:0,y:0}));
+const look=(now,box)=>{const live=bugs.find(b=>!b.el.hidden);
+  const T=ptr&&now-ptrAt<4000?ptr:live?[box.left+live.x,box.top+live.y]:null;
+  eyes.forEach(o=>{let x=0,y=0;if(T){const r=o.eye.getBoundingClientRect(),dx=T[0]-r.left-r.width/2,dy=T[1]-r.top-r.height/2,d=Math.hypot(dx,dy)||1,k=Math.min(1,d/60);x=dx/d*11*k;y=dy/d*13*k}
+    o.x+=(x-o.x)*.14;o.y+=(y-o.y)*.14;o.el.setAttribute('transform',`translate(${o.x.toFixed(2)} ${o.y.toFixed(2)})`)})};
+
+/* stacked cards */
+const cards=all('.card');
+const fit=()=>cards.forEach((c,i)=>c.style.setProperty('--t',Math.min(20+i*9,innerHeight-c.offsetHeight-14)+'px'));
+const stack=()=>cards.forEach((c,i)=>{const n=cards[i+1];if(!n)return;const p=Math.max(0,Math.min(1,(c.getBoundingClientRect().top+c.offsetHeight-n.getBoundingClientRect().top)/c.offsetHeight));c.style.transform=p>0?`scale(${(1-.055*p).toFixed(4)})`:''});
+
+/* winding road */
+const road=$('road'),r0=$('r0'),r1=$('r1'),bugR=$('crawler');let len=0,stops=[],pos=0;
+const pave=()=>{const w=road.querySelector('svg').clientWidth,h=road.clientHeight,ys=all('li',road).map(l=>l.offsetTop+16),xs=ys.map((_,i)=>w*(i%2?.8:.24));
+  let d=`M${xs[0]} ${ys[0]}`;for(let i=1;i<ys.length;i++){const k=(ys[i]-ys[i-1])*.5;d+=`C${xs[i-1]} ${ys[i-1]+k} ${xs[i]} ${ys[i]-k} ${xs[i]} ${ys[i]}`}
+  r0.setAttribute('d',d);r1.setAttribute('d',d);len=r0.getTotalLength();r1.style.strokeDasharray=len+' '+(len+40);
+  $('stops').innerHTML=ys.map((y,i)=>`<circle class="stop" cx="${xs[i]}" cy="${y}" r="10"/>`).join('');stops=all('.stop',road).map((el,i)=>({el,y:ys[i]}));pos=Math.min(pos,len)};
+const crawl=()=>{const R=road.getBoundingClientRect(),want=still?0:len*Math.max(0,Math.min(1,(innerHeight*.55-R.top)/R.height));
+  pos+=(want-pos)*(still?1:.09);const a=r0.getPointAtLength(pos),b=r0.getPointAtLength(Math.min(len,pos+2)),c=r0.getPointAtLength(Math.max(0,pos-2));
+  r1.style.strokeDashoffset=still?0:len-pos;bugR.setAttribute('transform',`translate(${a.x} ${a.y}) rotate(${Math.atan2(b.y-c.y,b.x-c.x)*57.3+90+(want<pos-3?180:0)})`);
+  stops.forEach(s=>s.el.classList.toggle('on',still||s.y<=a.y+4))};
+
+/* one loop, only for what is on screen */
+const seen=new Set(),eye=new IntersectionObserver(es=>es.forEach(e=>seen[e.isIntersecting?'add':'delete'](e.target.id)));
+for(const i of['scene','contact','projects','road'])eye.observe($(i));
+const chipIO=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');chipIO.unobserve(e.target)}}));
+all('.sk li').forEach(l=>chipIO.observe(l));
+const ro=new ResizeObserver(()=>{fit();pave();crawl();const b=scene.getBoundingClientRect();bugs.forEach(g=>place(g,0,b.width,b.height))});ro.observe(road);ro.observe($('projects'));ro.observe(scene);addEventListener('resize',fit);
+let last=0;const loop=now=>{const dt=Math.min(.05,(now-last)/1000);last=now;
+  if(seen.has('scene')||seen.has('contact')){const b=scene.getBoundingClientRect();wob(now/1000);if(seen.has('scene'))bugs.forEach(g=>place(g,dt,b.width,b.height));look(now,b)}
+  if(seen.has('projects'))stack();if(seen.has('road'))crawl();requestAnimationFrame(loop)};
+wob(0);if(!still)requestAnimationFrame(loop);
+
+}
+</script>
+</body>
+</html>
